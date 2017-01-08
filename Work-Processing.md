@@ -37,7 +37,7 @@ compare: username-jq-ext01
 
 Check the differencea and hit to Create pull request button.
 
-# Update status.
+# 4. Update status.
 
 When the pulling request done, update its status to the Trello task.
 
@@ -45,7 +45,7 @@ Move task to the Complete section, click it to open Details popup, click to Gith
 
 ![](https://trello-attachments.s3.amazonaws.com/587220976703c6ac4a104d5f/58722301bf0afaa91c4169dd/5c4efd6a14183d50e340de5c2db59fd8/%234.png)
 
-#5 Check in the Test site
+# 5. Check in the Test site
 
 Go to [FrontDev](http://frontdev.newbie-dev.net/) and check the result, when task complete on the Test site, please update its status to Close on the Trello board.
 
