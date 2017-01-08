@@ -8,14 +8,14 @@ Each task has to 2 fields, include Tilte (example: username-jq-ext01) and Descri
 
 # 2. Create Git branch
 
-Checkout to **theme** branch and create a new branch
+Checkout to **theme** branch and in order to create a new branch:
 
 ```
 git checkout theme
 git checkout -b username-jq-ext01
 ``` 
 
-When task was complete, push it to the remote.
+Once you are done making talk working on local, push it to the remote.
 
 ```
 git push -u origin username-jq-ext01
@@ -39,7 +39,7 @@ Check the differencea and hit to Create pull request button.
 
 # 4. Update status.
 
-When the pulling request done, update its status to the Trello task.
+Once we are done creating pull request on Github, update its status to the Trello task.
 
 Move task to the Complete section, click it to open Details popup, click to Github button and attach the pull request just created as above.
 
