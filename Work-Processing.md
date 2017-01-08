@@ -8,10 +8,10 @@ Each task has to 2 fields, include Tilte (example: username-jq-ext01) and Descri
 
 # 2. Create Git branch
 
-Checkout to **theme** branch and in order to create a new branch:
+Checkout to **master** branch and create a new branch:
 
 ```
-git checkout theme
+git checkout master
 git checkout -b username-jq-ext01
 ``` 
 
@@ -31,7 +31,7 @@ Choose the branch that you want to merge it to theme branch.
 
 **Note**:
 
-base: choose theme branch
+base: choose master branch
 
 compare: username-jq-ext01
 
