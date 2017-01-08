@@ -2,7 +2,7 @@
 
 Go to [Trello](https://trello.com/) > [FrontDev](https://trello.com/b/zXVKfBzS/frontdev) board, create a new card in Task section.
 
-Each task has to 2 fields, include Tilte (example: username-jq-ext01) and Description describe the what do the task do.
+The title of task have to include git branch and normal title (example: username-jq-ext01 Initial jQuery).
 
 ![](https://trello-attachments.s3.amazonaws.com/587220976703c6ac4a104d5f/58722301bf0afaa91c4169dd/a6e32ba6a80916ac39d88e0449fab7d3/%231.png)
 
